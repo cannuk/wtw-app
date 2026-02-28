@@ -97,8 +97,22 @@ Click the walkie-talkie icon to see:
 
 ## Permissions
 
-- **Accessibility**: Required for detecting key-up events when other apps are focused. macOS will prompt on first launch.
-- **Launch at Login**: Enabled by default on first launch. Toggle via the menu bar.
+On first launch macOS will show several permission prompts. All are required for full functionality:
+
+### Incoming Network Connections
+
+macOS will ask **"Do you want the application WTW to accept incoming network connections?"** — click **Allow**. The app runs a local WebSocket server on `localhost:48923` that the Chrome extension connects to. This is local-only traffic and does not expose anything to the internet.
+
+### Accessibility
+
+macOS will prompt to grant Accessibility access in **System Settings → Privacy & Security → Accessibility**. This is required for the PTT shortcut to detect key-up (release) events when apps other than WTW are focused. Without it, the shortcut key-down will work but releasing the key won't re-mute — PTT will get "stuck on."
+
+### Login Items
+
+WTW registers itself as a Login Item on first launch so it starts automatically when you log in. You can disable this anytime via:
+
+- The WTW menu bar menu → uncheck **Launch at Login**, or
+- **System Settings → General → Login Items** → toggle WTW off
 
 ## License
 
