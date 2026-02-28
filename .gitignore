@@ -1,0 +1,16 @@
+# Swift / SPM
+.build/
+.swiftpm/
+build/
+*.xcodeproj
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Leftover extension artifacts
+.output/
+.wxt/
